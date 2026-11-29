@@ -12,8 +12,8 @@ codex = "latest"
 "github:alltuner/mise-completions-sync" = "latest"
 lua = "latest"
 node = "latest"
-oh-my-pi = { version = "latest", rename_exe = "omp" }
-opencode = { version = "latest", allow_builds = ["@opencode/cli"] }
+oh-my-pi = "latest"
+opencode = "latest"
 pi = "latest"
 pnpm = "latest"
 rust = "latest"
