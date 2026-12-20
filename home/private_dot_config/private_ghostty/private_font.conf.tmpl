@@ -1,0 +1,5 @@
+# Managed by chezmoi. Size is shared; the family is set only on macOS (duxlabs sets it on Linux).
+font-size = 12
+{{ if eq .chezmoi.os "darwin" -}}
+font-family = Maple Mono NF
+{{ end -}}

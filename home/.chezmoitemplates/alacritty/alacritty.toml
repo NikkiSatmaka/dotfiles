@@ -1,12 +1,38 @@
 [general]
-import = ["themes/catppuccin.toml"]
-live_config_reload = true
+import = [
+  "~/.config/alacritty/dank-theme.toml",
+  "~/.config/alacritty/font.toml"
+]
 
 [window]
-dynamic_padding = true
-opacity = 0.95
-blur = true
+decorations = "None"
+padding = { x = 12, y = 12 }
+opacity = 1.0
 
-[font]
-normal = { family = "Maple Mono NF" }
-size = 11.00
+[scrolling]
+history = 3023
+
+[cursor]
+style = { shape = "Block", blinking = "On" }
+blink_interval = 500
+unfocused_hollow = true
+
+[mouse]
+hide_when_typing = true
+
+[selection]
+save_to_clipboard = false
+
+[bell]
+duration = 0
+
+[keyboard]
+bindings = [
+  { key = "C",       mods = "Control|Shift", action = "Copy"  },
+  { key = "V",       mods = "Control|Shift", action = "Paste" },
+  { key = "N",       mods = "Control|Shift", action = "SpawnNewInstance" },
+  { key = "Equals",  mods = "Control|Shift", action = "IncreaseFontSize" },
+  { key = "Minus",   mods = "Control",       action = "DecreaseFontSize" },
+  { key = "Key0",    mods = "Control",       action = "ResetFontSize"    },
+  { key = "Enter",   mods = "Shift",         chars = "\n" },
+]
