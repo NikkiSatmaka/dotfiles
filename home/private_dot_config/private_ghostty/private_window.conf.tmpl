@@ -1,0 +1,4 @@
+# Managed by chezmoi. Window decorations are hidden only on Linux (tiling WM).
+{{ if eq .chezmoi.os "linux" -}}
+window-decoration = false
+{{ end -}}

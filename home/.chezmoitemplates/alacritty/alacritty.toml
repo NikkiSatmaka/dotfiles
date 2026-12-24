@@ -1,11 +1,11 @@
 [general]
 import = [
   "~/.config/alacritty/dank-theme.toml",
-  "~/.config/alacritty/font.toml"
+  "~/.config/alacritty/font.toml",
+  "~/.config/alacritty/window.toml"
 ]
 
 [window]
-decorations = "None"
 padding = { x = 12, y = 12 }
 opacity = 1.0
 

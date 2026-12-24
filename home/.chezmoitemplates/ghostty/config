@@ -1,6 +1,5 @@
 # Window Configuration
 window-theme = ghostty
-window-decoration = false
 window-padding-x = 12
 window-padding-y = 12
 background-opacity = 1.0
@@ -49,3 +48,5 @@ gtk-single-instance = true
 theme = dankcolors
 # macOS font (duxlabs sets the font on Linux)
 config-file = ?~/.config/ghostty/font.conf
+# Window decorations (hidden only on Linux)
+config-file = ?~/.config/ghostty/window.conf
